@@ -1,0 +1,13 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/HP/easyprofiler_demo/build/cmake_install.cmake",
+		"C:/Users/HP/easyprofiler_demo/build/easy_profiler_build/cmake_install.cmake",
+		"C:/Users/HP/easyprofiler_demo/build/easy_profiler_build/easy_profiler_core/cmake_install.cmake",
+		"C:/Users/HP/easyprofiler_demo/build/easy_profiler_build/profiler_gui/cmake_install.cmake",
+		"C:/Users/HP/easyprofiler_demo/build/easy_profiler_build/easy_profiler_converter/cmake_install.cmake",
+		"C:/Users/HP/easyprofiler_demo/build/easy_profiler_build/sample/cmake_install.cmake",
+		"C:/Users/HP/easyprofiler_demo/build/easy_profiler_build/reader/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

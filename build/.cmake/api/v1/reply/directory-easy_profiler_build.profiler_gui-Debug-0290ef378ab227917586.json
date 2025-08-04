@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "easy_profiler_build/profiler_gui",
+		"source" : "external/easy_profiler/profiler_gui"
+	}
+}

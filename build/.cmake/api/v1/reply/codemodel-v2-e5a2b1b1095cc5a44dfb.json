@@ -1,0 +1,219 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"build" : "easy_profiler_build",
+					"childIndexes" : 
+					[
+						2,
+						3,
+						4,
+						5,
+						6
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-easy_profiler_build-Debug-74125698f6869cc25f27.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "external/easy_profiler"
+				},
+				{
+					"build" : "easy_profiler_build/easy_profiler_core",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-easy_profiler_build.easy_profiler_core-Debug-07d0f86701e4f366bd2f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "external/easy_profiler/easy_profiler_core",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "easy_profiler_build/profiler_gui",
+					"jsonFile" : "directory-easy_profiler_build.profiler_gui-Debug-0290ef378ab227917586.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "external/easy_profiler/profiler_gui"
+				},
+				{
+					"build" : "easy_profiler_build/easy_profiler_converter",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-easy_profiler_build.easy_profiler_converter-Debug-864b5056e9db214dd90d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "external/easy_profiler/easy_profiler_converter",
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"build" : "easy_profiler_build/sample",
+					"jsonFile" : "directory-easy_profiler_build.sample-Debug-14f6a1858d9bca1d2373.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "external/easy_profiler/sample",
+					"targetIndexes" : 
+					[
+						4,
+						5
+					]
+				},
+				{
+					"build" : "easy_profiler_build/reader",
+					"jsonFile" : "directory-easy_profiler_build.reader-Debug-57bc6ea785a25f0597bc.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "external/easy_profiler/reader",
+					"targetIndexes" : 
+					[
+						3
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "EasyProfilerDemo",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4,
+						5,
+						6
+					],
+					"name" : "easy_profiler",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "EasyProfilerDemo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-EasyProfilerDemo-Debug-117adb630f40c1c2781a.json",
+					"name" : "EasyProfilerDemo",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "easy_profiler::@ae2246476c34cab36fd9",
+					"jsonFile" : "target-easy_profiler-Debug-675723ebd62cf466fcd8.json",
+					"name" : "easy_profiler",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "profiler_converter::@8cde7ad3d6d03856b5f7",
+					"jsonFile" : "target-profiler_converter-Debug-184e026cf820a89ce707.json",
+					"name" : "profiler_converter",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 6,
+					"id" : "profiler_reader::@d6f965ad4423c2ded0f7",
+					"jsonFile" : "target-profiler_reader-Debug-fc08b7f79fc5f99aa1cd.json",
+					"name" : "profiler_reader",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "profiler_sample::@ff2bfc41febe0dd7f79c",
+					"jsonFile" : "target-profiler_sample-Debug-7fd0d264acf1c28953d2.json",
+					"name" : "profiler_sample",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "profiler_sample_disabled_profiler::@ff2bfc41febe0dd7f79c",
+					"jsonFile" : "target-profiler_sample_disabled_profiler-Debug-3861b73932555568eacb.json",
+					"name" : "profiler_sample_disabled_profiler",
+					"projectIndex" : 1
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/HP/easyprofiler_demo/build",
+		"source" : "C:/Users/HP/easyprofiler_demo"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

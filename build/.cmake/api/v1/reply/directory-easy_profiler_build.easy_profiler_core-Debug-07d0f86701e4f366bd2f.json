@@ -1,0 +1,119 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"external/easy_profiler/easy_profiler_core/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 295,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 300,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 307,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 315,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 328,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib/cmake/easy_profiler",
+			"paths" : 
+			[
+				"build/easy_profiler_build/easy_profiler_core/generated/easy_profilerConfig.cmake",
+				"build/easy_profiler_build/easy_profiler_core/generated/easy_profilerConfigVersion.cmake"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "include/",
+			"paths" : 
+			[
+				"external/easy_profiler/easy_profiler_core/include/easy"
+			],
+			"type" : "directory"
+		},
+		{
+			"backtrace" : 3,
+			"component" : "Unspecified",
+			"destination" : ".",
+			"paths" : 
+			[
+				"external/easy_profiler/easy_profiler_core/LICENSE.MIT",
+				"external/easy_profiler/easy_profiler_core/LICENSE.APACHE"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 4,
+			"component" : "Development",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"easy_profiler_build/bin/libeasy_profiler.a"
+			],
+			"targetId" : "easy_profiler::@ae2246476c34cab36fd9",
+			"targetIndex" : 1,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 5,
+			"component" : "Unspecified",
+			"destination" : "lib/cmake/easy_profiler",
+			"exportName" : "easy_profilerTargets",
+			"exportTargets" : 
+			[
+				{
+					"id" : "easy_profiler::@ae2246476c34cab36fd9",
+					"index" : 1
+				}
+			],
+			"paths" : 
+			[
+				"easy_profiler_build/easy_profiler_core/CMakeFiles/Export/1c696b0fba0b49f4f060781b44fa9ac5/easy_profilerTargets.cmake"
+			],
+			"type" : "export"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "easy_profiler_build/easy_profiler_core",
+		"source" : "external/easy_profiler/easy_profiler_core"
+	}
+}

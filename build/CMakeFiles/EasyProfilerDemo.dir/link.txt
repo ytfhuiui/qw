@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\EasyProfilerDemo.dir/objects.a
+C:\Users\HP\Downloads\x86_64-15.1.0-release-win32-seh-msvcrt-rt_v12-rev0\mingw64\bin\ar.exe qc CMakeFiles\EasyProfilerDemo.dir/objects.a @CMakeFiles\EasyProfilerDemo.dir\objects1.rsp
+C:\Users\HP\Downloads\x86_64-15.1.0-release-win32-seh-msvcrt-rt_v12-rev0\mingw64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\EasyProfilerDemo.dir/objects.a -Wl,--no-whole-archive -o EasyProfilerDemo.exe -Wl,--out-implib,libEasyProfilerDemo.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\EasyProfilerDemo.dir\linkLibs.rsp

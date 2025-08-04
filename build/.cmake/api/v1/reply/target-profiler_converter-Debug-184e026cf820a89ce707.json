@@ -1,0 +1,318 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "easy_profiler_build/bin/profiler_converter.exe"
+		},
+		{
+			"path" : "easy_profiler_build/bin/profiler_converter.pdb"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"install",
+			"target_link_libraries",
+			"add_compile_options",
+			"include_directories"
+		],
+		"files" : 
+		[
+			"external/easy_profiler/easy_profiler_converter/CMakeLists.txt",
+			"external/easy_profiler/easy_profiler_core/CMakeLists.txt",
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 12,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 15,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 13,
+				"parent" : 0
+			},
+			{
+				"file" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 1,
+				"line" : 250,
+				"parent" : 4
+			},
+			{
+				"file" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 2,
+				"line" : 9,
+				"parent" : 6
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 9,
+				"parent" : 0
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 10,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-g -std=gnu++11"
+				},
+				{
+					"backtrace" : 7,
+					"fragment" : "-Wa,-mbig-obj"
+				},
+				{
+					"backtrace" : 3,
+					"fragment" : "-DEASY_CHRONO_STEADY_CLOCK=0"
+				},
+				{
+					"backtrace" : 3,
+					"fragment" : "-DEASY_CHRONO_HIGHRES_CLOCK=0"
+				},
+				{
+					"backtrace" : 3,
+					"fragment" : "-DEASY_OPTION_START_LISTEN_ON_STARTUP=0"
+				},
+				{
+					"backtrace" : 3,
+					"fragment" : "-DEASY_OPTION_MEASURE_STORAGE_EXPAND=0"
+				},
+				{
+					"backtrace" : 3,
+					"fragment" : "-DEASY_OPTION_STORAGE_EXPAND_BLOCKS_ON=0"
+				},
+				{
+					"backtrace" : 3,
+					"fragment" : "-DEASY_OPTION_TRUNCATE_LONG_RUNTIME_NAMES=0"
+				},
+				{
+					"backtrace" : 3,
+					"fragment" : "-DEASY_OPTION_CHECK_MAX_VALUE_DATA_SIZE=0"
+				},
+				{
+					"backtrace" : 3,
+					"fragment" : "-DEASY_OPTION_IMPLICIT_THREAD_REGISTRATION=1"
+				},
+				{
+					"backtrace" : 3,
+					"fragment" : "-DEASY_OPTION_EVENT_TRACING_ENABLED=1"
+				},
+				{
+					"backtrace" : 3,
+					"fragment" : "-DEASY_OPTION_LOW_PRIORITY_EVENT_TRACING=1"
+				},
+				{
+					"backtrace" : 3,
+					"fragment" : "-DEASY_OPTION_LOG_ENABLED=0"
+				},
+				{
+					"backtrace" : 3,
+					"fragment" : "-DEASY_OPTION_PRETTY_PRINT_FUNCTIONS=0"
+				},
+				{
+					"backtrace" : 3,
+					"fragment" : "-DEASY_OPTION_BUILTIN_COLORS=1"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 3,
+					"define" : "BUILD_WITH_EASY_PROFILER=1"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "EASY_DEFAULT_PORT=28077"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "EASY_PROFILER_STATIC=1"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "EASY_PROFILER_VERSION_MAJOR=2"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "EASY_PROFILER_VERSION_MINOR=1"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "EASY_PROFILER_VERSION_PATCH=0"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 8,
+					"path" : "C:/Users/HP/easyprofiler_demo/external/easy_profiler/easy_profiler_converter/../easy_profiler_core"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "C:/Users/HP/easyprofiler_demo/external/easy_profiler/easy_profiler_converter/./include"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/HP/easyprofiler_demo/external/easy_profiler/easy_profiler_core/include"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					1
+				],
+				"standard" : "11"
+			},
+			"sourceIndexes" : 
+			[
+				2,
+				3,
+				4
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 3,
+			"id" : "easy_profiler::@ae2246476c34cab36fd9"
+		}
+	],
+	"id" : "profiler_converter::@8cde7ad3d6d03856b5f7",
+	"install" : 
+	{
+		"destinations" : 
+		[
+			{
+				"backtrace" : 2,
+				"path" : "bin"
+			}
+		],
+		"prefix" : 
+		{
+			"path" : "C:/Program Files (x86)/EasyProfilerDemo"
+		}
+	},
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-g",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "..\\bin\\libeasy_profiler.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-lws2_32",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-lpsapi",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "profiler_converter",
+	"nameOnDisk" : "profiler_converter.exe",
+	"paths" : 
+	{
+		"build" : "easy_profiler_build/easy_profiler_converter",
+		"source" : "external/easy_profiler/easy_profiler_converter"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Header Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1
+			]
+		},
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				2,
+				3,
+				4
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"path" : "external/easy_profiler/easy_profiler_converter/converter.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "external/easy_profiler/easy_profiler_converter/reader.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "external/easy_profiler/easy_profiler_converter/converter.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "external/easy_profiler/easy_profiler_converter/reader.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "external/easy_profiler/easy_profiler_converter/main.cpp",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "EXECUTABLE"
+}
